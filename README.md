@@ -27,7 +27,6 @@
 │   └── modernz.conf         界面选项（只写和默认不同的项）
 ├── scripts/
 │   ├── bili-danmaku.lua     B 站弹幕下载、转换、挂载
-│   ├── idle-screen.lua      空闲界面：渐变背景，自动弹出最近播放
 │   ├── interpolation.lua    插帧开关，启动时挂上
 │   ├── menu/                链接 · 右键菜单脚本
 │   ├── modernz.lua          链接 · 界面脚本
@@ -93,7 +92,7 @@ paru -S --needed python-biliass
 | Ctrl+`    | 开关 RIFE 插帧 | 默认开启，2 倍                                                                 |
 | Ctrl+1    | 开关超分       | 默认开启，Anime4K 极致档（去模糊 + Restore CNN L + 放大 CNN x2 L）。其他档位在右键「视频 > 超分模式」里选 |
 | Ctrl+V    | 播放剪贴板里的链接  | 读取 Ctrl+C 复制的内容                                                          |
-| h         | 打开最近播放列表   | 空闲时自动弹出。↑/↓ 选择，历史记录在`~/.local/state/mpv/watch_history.jsonl`             |
+| h         | 打开最近播放列表   | ↑/↓ 选择，历史记录在`~/.local/state/mpv/watch_history.jsonl`                        |
 | d         | 开关 B 站弹幕   | 默认开启                                                                     |
 
 完整按键见 `input.conf`。
