@@ -1,6 +1,6 @@
 local mp = require("mp")
 
--- RIFE 2 倍插帧的开关，启动时挂上。参数都在 frame-interpolation/rife.vpy 里。
+-- RIFE 2 倍插帧的开关，默认关闭。参数都在 frame-interpolation/rife.vpy 里。
 local vpy = mp.command_native({ "expand-path", "~~/frame-interpolation/rife.vpy" })
 
 local function is_rife(f)
@@ -54,7 +54,3 @@ mp.observe_property("vf", "native", function()
 end)
 
 mp.add_key_binding(nil, "toggle", toggle)
-
-if not is_on() then
-    on(true)
-end

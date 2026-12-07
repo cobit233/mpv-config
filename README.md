@@ -27,7 +27,7 @@
 │   └── modernz.conf         界面选项（只写和默认不同的项）
 ├── scripts/
 │   ├── bili-danmaku.lua     B 站弹幕下载、转换、挂载
-│   ├── interpolation.lua    插帧开关，启动时挂上
+│   ├── interpolation.lua    插帧开关，默认关闭
 │   ├── menu/                链接 · 右键菜单脚本
 │   ├── modernz.lua          链接 · 界面脚本
 │   ├── play-clipboard.lua   播放剪贴板里的链接
@@ -89,7 +89,7 @@ paru -S --needed python-biliass
 | j         | 切换字幕轨道     |                                                                          |
 | #         | 切换音轨       |                                                                          |
 | 右键        | 弹出菜单       |                                                                          |
-| Ctrl+`    | 开关 RIFE 插帧 | 默认开启，2 倍                                                                 |
+| Ctrl+`    | 开关 RIFE 插帧 | 默认关闭，2 倍                                                                 |
 | Ctrl+1    | 开关超分       | 默认开启，Anime4K 极致档（去模糊 + Restore CNN L + 放大 CNN x2 L）。其他档位在右键「视频 > 超分模式」里选 |
 | Ctrl+V    | 播放剪贴板里的链接  | 读取 Ctrl+C 复制的内容                                                          |
 | h         | 打开最近播放列表   | ↑/↓ 选择，历史记录在`~/.local/state/mpv/watch_history.jsonl`                        |
